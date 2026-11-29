@@ -31,7 +31,7 @@ export default {
     if (client_extras && modified_bitrates) {
       client_extras = client_extras.replace(
         /name=video.bitrate&value=[^&]+/gi,
-        `name=video.bitrate&value=${env.BITRATE}}`
+        `name=video.bitrate&value=${env.BITRATE}`
       );
       params.set("X-Plex-Client-Profile-Extra", client_extras);
     }
